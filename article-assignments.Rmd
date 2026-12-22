@@ -35,8 +35,8 @@ knitr::opts_chunk$set(echo = TRUE)
 |----|----|----------|-------|
 |3|1/22|220435897, 220340832|[Mesgarani et al. (2014)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350233/)|
 |4|1/29|219754084, 219425800|[van Wassenhove et al. (2007)](https://www.utdallas.edu/~assmann/hcs6367/van_wassenhove_grant_poeppel07.pdf)|
-|4|1/29|220501524, 217169533|[Sohoglu et al.(2012)](https://www.jneurosci.org/content/jneuro/32/25/8443.full.pdf)|
-|5|2/05|219904457, 221579461|[Scharinger et al. (2011)](https://www.researchgate.net/profile/William-Idsardi/publication/51123294_A_Comprehensive_Three-dimensional_Cortical_Map_of_Vowel_Space/links/565232c708ae4988a7aef7ca/A-Comprehensive-Three-dimensional-Cortical-Map-of-Vowel-Space.pdf)|
+|4|1/29|221579461, 217169533|[Sohoglu et al.(2012)](https://www.jneurosci.org/content/jneuro/32/25/8443.full.pdf)|
+|5|2/05|219904457, 220501524|[Scharinger et al. (2011)](https://www.researchgate.net/profile/William-Idsardi/publication/51123294_A_Comprehensive_Three-dimensional_Cortical_Map_of_Vowel_Space/links/565232c708ae4988a7aef7ca/A-Comprehensive-Three-dimensional-Cortical-Map-of-Vowel-Space.pdf)|
 |5|2/05|219334218, 220362935|[Arsenault and Buchsbaum (2015)](https://www.jneurosci.org/content/jneuro/35/2/634.full.pdf)|
 |6|2/12|220734349, 219778158|[Möttönen and Watkins (2009)](https://www.jneurosci.org/content/jneuro/29/31/9819.full.pdf)|
 |6|2/12|220459574, 220208112|[Jochaut et al. (2015)](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00171/full)|
