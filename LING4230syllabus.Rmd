@@ -76,7 +76,7 @@ We will go over the day's lecture and discuss issues and problems presented in t
 
 1) I will present for about an hour during each meeting. The materials I will present will come directly from the textbook, with some supplemental materials added
 
-2) After my presentation there will be two student presentations of primary research articles associated with each chapter. For example, if the chapter is about word structure representation in the brain, we will read a few articles directly reporting results of experiments dealing with word structure. **These articles will then be presented by students.** Students will present in pairs, and each pair will be responsible for one presentation of an article during the term. The presentation should be roughly 10-12 minutes long and MUST INCLUDE: the **question** the article is addressing, the **method** the researchers use to answer the question, the **results** of the experiment, and the author's **interpretation** of the results. The presentation must conclude with at least two discussion questions you might have about the article. The articles themselves will be linked below. Pairs are randomly assigned to a particular article (see the [article assignments](article-assignments.html)). 
+2) After my presentation there will be one or two student presentations of primary research articles associated with each chapter. For example, if the chapter is about word structure representation in the brain, we will read a few articles directly reporting results of experiments dealing with word structure. **These articles will then be presented by students.** Students will present in pairs (with one group of three), and each group will be responsible for one presentation of an article during the term. The presentation should be roughly 10-12 minutes long and MUST INCLUDE: the **question** the article is addressing, the **method** the researchers use to answer the question, the **results** of the experiment, and the author's **interpretation** of the results. The presentation must conclude with at least two discussion questions you might have about the article. The articles themselves will be linked below. Groups are randomly assigned to a particular article (see the [article assignments](article-assignments.html)). 
 
 #### Article questions
 
@@ -92,7 +92,7 @@ Each set of questions if worth 5% of your grade. If you submit competent questio
 
 #### Structure of journal article presentations
 
-As explained above, students are responsible for one article presentation, given in pairs, during the term. The presentation should last around 10-12 minutes and shouldn't exceed 20 slides. Please use [slides.google.com](slides.google.com) to compose your presentation so that we can access it seamlessly in class. When you save your file, besure to do so in the following manner: "YOUR_LAST_NAMES-ARTICLE_AUTHOR_NAME_Winter2027". The general structure of the presentation should be:
+As explained above, students are responsible for one article presentation, given in pairs (with one group of three), during the term. The presentation should last around 10-12 minutes and shouldn't exceed 20 slides. Please use [slides.google.com](slides.google.com) to compose your presentation so that we can access it seamlessly in class. When you save your file, besure to do so in the following manner: "YOUR_LAST_NAMES-ARTICLE_AUTHOR_NAME_Winter2027". The general structure of the presentation should be:
 
 * Introduce the problem/question asked by the article
 * Provide some background on what the article says has already been done regarding this topic
@@ -100,6 +100,10 @@ As explained above, students are responsible for one article presentation, given
 * Explain the results of the experiment(s), using visuals like graphs and plots, along with your own explanations
 * What does this mean for the original question being asked?
 * Any questions you might have about the research
+
+**Working as a team:** Your team should meet and work on the reading and the presentation together. **All presenters must speak**, and the work, including designing the slides, must be shared equally: each member of a pair is responsible for half of the presentation (a third each in the group of three).
+
+**Submitting your slides:** Your presentation must be submitted to eClass **in PDF format before the date of your presentation**. One submission per team is enough. In Google Slides, choose File > Download > PDF Document, and use the file name format given above.
 
 Here are some sample presentations. Good ones: [this](Mauti-21_plasticity.pdf) and [this](LING 4320 miglietta 2013.pdf). Too much text on the slides in [this](LING 4230 - presentation slides.pdf) and [this.](article_20.pdf)
 

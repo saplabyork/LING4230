@@ -31,25 +31,24 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## Article assignments
 
-|Week|Date|Student 1|Student 2|Article|
-|----|----|---------|---------|-------|
-|3|1/22|220577847|(presenting solo)|[Kubanek et al.(2013)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053398)|
-|3|1/22|220435897|220340832|[Mesgarani et al. (2014)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350233/)|
-|4|1/29|219754084|219425800|[van Wassenhove et al. (2007)](https://www.utdallas.edu/~assmann/hcs6367/van_wassenhove_grant_poeppel07.pdf)|
-|4|1/29|220501524|217169533|[Sohoglu et al.(2012)](https://www.jneurosci.org/content/jneuro/32/25/8443.full.pdf)|
-|5|2/05|219904457|221579461|[Scharinger et al. (2011)](https://www.researchgate.net/profile/William-Idsardi/publication/51123294_A_Comprehensive_Three-dimensional_Cortical_Map_of_Vowel_Space/links/565232c708ae4988a7aef7ca/A-Comprehensive-Three-dimensional-Cortical-Map-of-Vowel-Space.pdf)|
-|5|2/05|219334218|220362935|[Arsenault and Buchsbaum (2015)](https://www.jneurosci.org/content/jneuro/35/2/634.full.pdf)|
-|6|2/12|220734349|219778158|[Möttönen and Watkins (2009)](https://www.jneurosci.org/content/jneuro/29/31/9819.full.pdf)|
-|6|2/12|220459574|220208112|[Jochaut et al. (2015)](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00171/full)|
-|7|2/26|220834560|220391710|[Marinkovic et al.(2003)](https://www.cell.com/neuron/pdf/S0896-6273(03)00197-1.pdf)|
-|7|2/26|220588562|219595008|[MacGregor et al. (2012)](https://www.nature.com/articles/ncomms1715)|
-|8|3/05|222248249|219628080|[Pobric et al. (2007)](https://www.pnas.org/doi/full/10.1073/pnas.0707383104)|
-|8|3/05|220502597|218090571|[Huth and Gallant (2016)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4852309/)|
-|9|3/12|218476325|219835131|[Federmeier and Kutas (1999)](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=8aec17d667f5b58fe2d9473a94553b13c6fd63a7)|
-|9|3/12|220458329|220483566|[van Berkum et al.(2003)](https://pure.mpg.de/rest/items/item_59347/component/file_59348/content)|
-|10|3/19|218961946|219747286|[Chow et al.(2016)](https://www.tandfonline.com/doi/pdf/10.1080/23273798.2015.1066832?casa_token=rmJx9Y2NmTgAAAAA:WTijYCC7BY7zm3itNZfeXh43aa5taAIVVX6Q-G9LBmzEttgcxayhYL4bpq9sDcYfVymO0tnHII8)|
-|10|3/19|219514124|220226023|[Klimovich-Gray et al. (2019)](https://www.jneurosci.org/content/jneuro/39/3/519.full.pdf)|
-|11|4/02|220400933|221779038|[Pallier et al.(2011)](https://www.pnas.org/doi/full/10.1073/pnas.1018711108)|
-|11|4/02|219803766|221029194|[Bemis and Pylkkänen (2011)](https://www.jneurosci.org/content/jneuro/31/8/2801.full.pdf)|
-|12|4/05|220643193|219623297|[Matchin et al.(2014)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4252493/)|
-|12|4/05|219608538|220472767|[Amici et al.(2007)](https://www.jneurosci.org/content/jneuro/27/23/6282.full.pdf)|
+|Week|Date|Presenters (student numbers)|Article|
+|----|----|----------|-------|
+|3|1/22|220435897, 220340832|[Mesgarani et al. (2014)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350233/)|
+|4|1/29|219754084, 219425800|[van Wassenhove et al. (2007)](https://www.utdallas.edu/~assmann/hcs6367/van_wassenhove_grant_poeppel07.pdf)|
+|4|1/29|220501524, 217169533|[Sohoglu et al.(2012)](https://www.jneurosci.org/content/jneuro/32/25/8443.full.pdf)|
+|5|2/05|219904457, 221579461|[Scharinger et al. (2011)](https://www.researchgate.net/profile/William-Idsardi/publication/51123294_A_Comprehensive_Three-dimensional_Cortical_Map_of_Vowel_Space/links/565232c708ae4988a7aef7ca/A-Comprehensive-Three-dimensional-Cortical-Map-of-Vowel-Space.pdf)|
+|5|2/05|219334218, 220362935|[Arsenault and Buchsbaum (2015)](https://www.jneurosci.org/content/jneuro/35/2/634.full.pdf)|
+|6|2/12|220734349, 219778158|[Möttönen and Watkins (2009)](https://www.jneurosci.org/content/jneuro/29/31/9819.full.pdf)|
+|6|2/12|220459574, 220208112|[Jochaut et al. (2015)](https://www.frontiersin.org/articles/10.3389/fnhum.2015.00171/full)|
+|7|2/26|220834560, 220391710|[Marinkovic et al.(2003)](https://www.cell.com/neuron/pdf/S0896-6273(03)00197-1.pdf)|
+|7|2/26|220588562, 219595008|[MacGregor et al. (2012)](https://www.nature.com/articles/ncomms1715)|
+|8|3/05|222248249, 219628080|[Pobric et al. (2007)](https://www.pnas.org/doi/full/10.1073/pnas.0707383104)|
+|8|3/05|220502597, 218090571|[Huth and Gallant (2016)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4852309/)|
+|9|3/12|218476325, 219835131|[Federmeier and Kutas (1999)](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=8aec17d667f5b58fe2d9473a94553b13c6fd63a7)|
+|9|3/12|220458329, 220483566|[van Berkum et al.(2003)](https://pure.mpg.de/rest/items/item_59347/component/file_59348/content)|
+|10|3/19|218961946, 219747286, 220577847|[Chow et al.(2016)](https://www.tandfonline.com/doi/pdf/10.1080/23273798.2015.1066832?casa_token=rmJx9Y2NmTgAAAAA:WTijYCC7BY7zm3itNZfeXh43aa5taAIVVX6Q-G9LBmzEttgcxayhYL4bpq9sDcYfVymO0tnHII8)|
+|10|3/19|219514124, 220226023|[Klimovich-Gray et al. (2019)](https://www.jneurosci.org/content/jneuro/39/3/519.full.pdf)|
+|11|4/02|220400933, 221779038|[Pallier et al.(2011)](https://www.pnas.org/doi/full/10.1073/pnas.1018711108)|
+|11|4/02|219803766, 221029194|[Bemis and Pylkkänen (2011)](https://www.jneurosci.org/content/jneuro/31/8/2801.full.pdf)|
+|12|4/05|220643193, 219623297|[Matchin et al.(2014)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4252493/)|
+|12|4/05|219608538, 220472767|[Amici et al.(2007)](https://www.jneurosci.org/content/jneuro/27/23/6282.full.pdf)|
